@@ -24,9 +24,18 @@ Localisation subcellulaire de protéines humaines et embeddings ESM-2 précalcul
 - Détail dans `LISEZMOI.txt`, à l'intérieur de l'archive.
 - Sources : UniProtKB/Swiss-Prot, release 2026_04 (https://www.uniprot.org), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), données transformées (sélection, découpage, embeddings). ESM-2 : Lin et al., *Science* 2023 ; weights publiés par Meta AI sous licence MIT.
 
+## `j1-b2-scanner-partenaire.zip` (1,3 Mo)
+
+Images en gris et weights d'un petit réseau de neurones convolutif, pour un exercice de transfer learning (probing, fine-tuning) et de mémoire du GPU.
+
+- `scanner-partenaire/` : 340 images PNG de 64 × 64 pixels, en `entrainement/` (40, dont 18 avec une tumeur) et `validation/` (300, dont 151 avec une tumeur), chacune rangée en `pas-de-tumeur/` ou `tumeur/`.
+- `reseau-equipe.pt` : les weights du réseau de départ (`state_dict` PyTorch).
+- Données d'exercice issues du cours de deep learning de l'auteur : aucune donnée de patient.
+
 ## Empreintes SHA-256
 
 | Fichier | SHA-256 |
 | --- | --- |
 | `tcga_brca_pam50.csv.gz` | `9e3c274c7b8ff14fd9fb18e0dd5b141c8c94dd67e612e50d5e5185c7ffa0dc2f` |
 | `intersession-esm2-donnees.zip` | `7e3a5c0e5adab05032087a0dde0d2e3ec61577b0dc4c79ae16f6e5a8496e8edb` |
+| `j1-b2-scanner-partenaire.zip` | `979e5d9567bab70f5d64f73242d2b406dc7dd7e9cd4490b32f415b9b446e7b38` |
