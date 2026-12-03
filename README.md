@@ -32,6 +32,14 @@ Images en gris et weights d'un petit réseau de neurones convolutif, pour un exe
 - `reseau-equipe.pt` : les weights du réseau de départ (`state_dict` PyTorch).
 - Données d'exercice issues du cours de deep learning de l'auteur : aucune donnée de patient.
 
+## `j2-b1-rag.zip` (5,4 Mo)
+
+Documentation technique découpée en passages, questions et embeddings, pour un exercice de recherche de passages (retrieval) et de réponse par un LLM (RAG).
+
+- Contenu : la documentation de trois sources nf-core découpée en 492 passages, 30 questions avec la phrase qui y répond (20 de validation, 10 de test), les embeddings des passages (e5-small-v2 et qwen3-embedding-8b), les fichiers de documentation d'origine et les scripts de préparation.
+- Source : nf-core/rnaseq 3.28.0, nf-core/sarek 3.12.0 et les pages « Running pipelines » du site nf-core (nf-core/website), sous licence MIT ; licences et commits dans `corpus/`.
+- Questions et phrases de référence écrites pour l'exercice. Données d'exercice : aucune donnée personnelle.
+
 ## Empreintes SHA-256
 
 | Fichier | SHA-256 |
@@ -39,3 +47,4 @@ Images en gris et weights d'un petit réseau de neurones convolutif, pour un exe
 | `tcga_brca_pam50.csv.gz` | `9e3c274c7b8ff14fd9fb18e0dd5b141c8c94dd67e612e50d5e5185c7ffa0dc2f` |
 | `intersession-esm2-donnees.zip` | `7e3a5c0e5adab05032087a0dde0d2e3ec61577b0dc4c79ae16f6e5a8496e8edb` |
 | `j1-b2-scanner-partenaire.zip` | `979e5d9567bab70f5d64f73242d2b406dc7dd7e9cd4490b32f415b9b446e7b38` |
+| `j2-b1-rag.zip` | `7024f731e6c805cc7ad28e4fe679b13eedc7d4924d9bb50e15a7de4e4ec4700c` |
